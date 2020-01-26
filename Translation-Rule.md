@@ -8,6 +8,7 @@
 |:-:|:-:|
 |cmavo|シマヴォ（cmavo）|
 |gismu|ギスム（gismu）|
+|idiom|イディオム|
 |lojban|ロジバン|
 |place structure|位置構造|
 |See ... for more information.|詳細については、…を参照してほしい。|
