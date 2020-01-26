@@ -7,6 +7,7 @@
 |英語|日本語|
 |:-:|:-:|
 |cmavo|シマヴォ（cmavo）|
+|final component|最終構成要素|
 |gismu|ギスム（gismu）|
 |idiom|イディオム|
 |lojban|ロジバン|
