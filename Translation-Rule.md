@@ -6,7 +6,7 @@
 
 |英語|日本語|
 |:-:|:-:|
-|cmavo|シマヴォ（cmavo）|
+|cmavo|シマヴォ|
 |final component|最終構成要素|
 |gismu|ギスム|
 |idiom|イディオム|
