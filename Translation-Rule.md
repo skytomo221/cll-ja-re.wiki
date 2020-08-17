@@ -6,7 +6,7 @@
 
 |英語|日本語|
 |:-:|:-:|
-|cmavo|シマヴォ|
+|cmavo|シマボ|
 |final component|最終構成要素|
 |gismu|ギスム|
 |idiom|イディオム|
@@ -18,5 +18,6 @@
 |tanru|タンル|
 |description sumti|描写スムティ|
 |first place of ...|…の第一項|
-|lujvo|ルジヴォ|
+|lujvo|ルジボ|
+|fu'ivla|フヒブラ|
 
