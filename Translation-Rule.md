@@ -18,4 +18,5 @@
 |tanru|タンル|
 |description sumti|描写スムティ|
 |first place of ...|…の第一項|
+|lujvo|ルジヴォ|
 
