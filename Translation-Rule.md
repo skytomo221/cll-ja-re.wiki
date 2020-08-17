@@ -11,7 +11,7 @@
 |gismu|ギスム|
 |idiom|イディオム|
 |lojban|ロジバン|
-|place structure|位置構造|
+|place structure|場所構造|
 |See ... for more information.|詳細については、…を参照してほしい。|
 |selbri|セルブリ|
 |sumti|スムティ|
