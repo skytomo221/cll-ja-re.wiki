@@ -20,4 +20,6 @@
 |first place of ...|…の第一項|
 |lujvo|ルジボ|
 |fu'ivla|フヒブラ|
+|brivla|ブリブラ|
+
 
