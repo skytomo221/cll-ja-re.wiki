@@ -21,5 +21,6 @@
 |lujvo|ルジボ|
 |fu'ivla|フヒブラ|
 |brivla|ブリブラ|
+|vocative phrase|呼びかけ文|
 
 
