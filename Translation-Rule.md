@@ -22,5 +22,5 @@
 |fu'ivla|フヒブラ|
 |brivla|ブリブラ|
 |vocative phrase|呼びかけ文|
-
+|pause|休止|
 
