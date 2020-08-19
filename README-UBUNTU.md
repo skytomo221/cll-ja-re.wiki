@@ -1,4 +1,4 @@
-これは[README-UBUNTU.md](https://github.com/skytomo221/cll-ja-re/blob/master/README-UBUNTU.md)をしたものです。
+これは [README-UBUNTU.md](https://github.com/skytomo221/cll-ja-re/blob/master/README-UBUNTU.md) をしたものです。
 
 # 前提条件をインストールする
 
