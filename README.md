@@ -1,6 +1,6 @@
 # README
 
-これは [README](README) を翻訳したものです。
+これは [README](https://github.com/skytomo221/cll-ja-re/blob/master/README) を翻訳したものです。
 
 ## Requirements （前提条件）
 
